@@ -11,7 +11,6 @@ import numpy as np
 # python -u run.py --is_training 1 --model InversionNet --batch_size 10 --devices 0,1
 # python -u run.py --is_training 1 --model Transformer --batch_size 10 --devices 0,1
 # python -u run.py --is_training 1 --model MoETransformer --batch_size 10 --devices 0,1
-# python -u run.py --is_training 1 --model SeisExp_CNN --batch_size 60 --devices 0,1
 
 # Bert  d_model 560
 # GPT-2  d_model 776
