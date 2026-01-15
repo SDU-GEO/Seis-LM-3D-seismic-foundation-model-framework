@@ -1,2 +1,2 @@
-# SeisInv-LM:3D seismic inversion large model framework
+# SeisInv-LM: 3D seismic inversion large model framework
 
